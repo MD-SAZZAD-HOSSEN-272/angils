@@ -1,0 +1,20 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <filter id="b" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" rx="120" fill="url(#g)"/>
+  <circle cx="360" cy="520" r="280" fill="white" opacity="0.22" filter="url(#b)"/>
+  <circle cx="820" cy="650" r="300" fill="white" opacity="0.16" filter="url(#b)"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto" fill="white">
+    <text x="96" y="102" font-size="34" opacity="0.9">ANGILS</text>
+    <text x="96" y="1120" font-size="54" font-weight="700">Cloud</text>
+  </g>
+</svg>
+
